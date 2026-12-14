@@ -1,0 +1,55 @@
+html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My First Form Page</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+<h1>Student Registration</h1>
+</header>
+<nav>
+<a href="#">Home</a>
+<a href="#">About</a>
+<a href="#">Contact</a>
+</nav>
+
+<main>
+<section class="card">
+<h2>About This Page</h2>
+<p>This page demonstrates a semantic HTML structure with a working form. The form
+below is designed to send data to a server using the POST method.</p>
+</section>
+<section class="card">
+<h2>Register</h2>
+<form action="/register" method="POST">
+<p>
+<label for="fullname">Full Name:</label>
+<input type="text" id="fullname" name="fullname" required>
+</p>
+<p>
+<label for="email">Email Address:</label>
+<input type="email" id="email" name="email" required>
+</p>
+<p>
+<label for="password">Password:</label>
+<input type="password" id="password" name="password" required minlength="6">
+</p>
+<p>
+<label for="message">Short Bio:</label>
+<textarea id="message" name="message" rows="4"></textarea>
+</p>
+<p>
+<button type="submit" class="btn">Register</button>
+</p>
+</form>
+
+</section>
+</main>
+<footer>
+<p>&copy; 2026 CIT 2204 Practical</p>
+</footer>
+</body>
+</html>
